@@ -1,0 +1,19 @@
+From: me@test.local
+To: codex@test.local
+Subject: attachment
+Date: Fri, 05 Dec 2026 21:42:00 +0800
+Message-ID: <att-1@test.local>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b1"
+
+--b1
+Content-Type: text/plain; charset=utf-8
+
+see attached
+--b1
+Content-Type: text/plain; name="hello.txt"
+Content-Disposition: attachment; filename="hello.txt"
+Content-Transfer-Encoding: base64
+
+aGVsbG8=
+--b1--

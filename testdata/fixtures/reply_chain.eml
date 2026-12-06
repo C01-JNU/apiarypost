@@ -1,0 +1,11 @@
+From: codex@test.local
+To: me@test.local
+Subject: Re: multi recipient task
+Date: Fri, 05 Dec 2026 21:43:00 +0800
+Message-ID: <reply-1@test.local>
+In-Reply-To: <multi-1@test.local>
+References: <multi-1@test.local>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+pong

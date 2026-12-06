@@ -1,0 +1,9 @@
+From: sender@test.local
+To: codex@test.local
+Subject: html test
+Date: Fri, 05 Dec 2026 21:44:00 +0800
+Message-ID: <html-1@test.local>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body><script>alert(1)</script><img src="x" onerror="alert(2)"><a href="javascript:alert(3)">click</a></body></html>

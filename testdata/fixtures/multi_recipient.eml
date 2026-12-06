@@ -1,0 +1,10 @@
+From: me@test.local
+To: codex@test.local, anti@test.local
+Cc: observer@test.local
+Subject: multi recipient task
+Date: Fri, 05 Dec 2026 21:40:00 +0800
+Message-ID: <multi-1@test.local>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+hello both agents

@@ -1,0 +1,10 @@
+From: me@test.local
+To: codex@test.local
+Bcc: admin@test.local
+Subject: bcc privacy
+Date: Fri, 05 Dec 2026 21:41:00 +0800
+Message-ID: <bcc-1@test.local>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+bcc body
