@@ -1,0 +1,17 @@
+ApiaryPost
+Copyright (c) 2026 C01-JNU
+
+ApiaryPost is derived from Mailpit.
+
+Mailpit
+Copyright (c) 2022-Now() Ralph Slooten
+Licensed under the MIT License. See LICENSE.
+
+The original Mailpit project: https://github.com/axllent/mailpit
+ApiaryPost repository: https://github.com/C01-JNU/apiarypost
+
+ApiaryPost is independent and is not affiliated with or endorsed by the
+Mailpit project or its maintainer.
+
+Third-party dependencies are licensed under their own terms. See
+`internal/licenses/` and the generated notices for their licenses.

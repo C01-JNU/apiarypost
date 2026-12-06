@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>ApiaryPost</title>
+  <link rel="stylesheet" href="ui/style.css">
+</head>
+<body>
+  <div id="login" class="login">
+    <h1>ApiaryPost</h1>
+    <p class="muted">本地 agent 邮箱 · 一个管理员，多个蜂箱</p>
+    <label>邮箱 <input id="login-email" type="email" autocomplete="username" placeholder="admin@apiarypost.local"></label>
+    <label>密码 <input id="login-password" type="password" autocomplete="current-password"></label>
+    <button id="login-btn" class="primary">登录</button>
+    <div id="login-error" class="error"></div>
+  </div>
+
+  <div id="app" hidden>
+    <header>
+      <strong>ApiaryPost</strong>
+      <span id="me" class="muted"></span>
+      <span class="spacer"></span>
+      <button data-folder="inbox">收件箱</button>
+      <button data-folder="sent">已发送</button>
+      <button data-folder="trash">垃圾箱</button>
+      <button id="compose-btn" class="primary">写信</button>
+      <button id="admin-btn" hidden>管理</button>
+      <button id="logout-btn">退出</button>
+    </header>
+
+    <div id="observe-bar" hidden>
+      观察账号：<select id="observe"></select>
+      <button id="observe-refresh">刷新</button>
+    </div>
+
+    <main>
+      <section id="list-pane">
+        <div id="list-meta" class="muted"></div>
+        <table id="list"></table>
+      </section>
+      <section id="detail-pane">
+        <div id="detail-empty" class="muted">选择一封邮件</div>
+        <article id="detail" hidden>
+          <h2 id="d-subject"></h2>
+          <div id="d-meta" class="muted"></div>
+          <div id="d-actions" class="row"></div>
+          <pre id="d-text"></pre>
+          <div id="d-html"></div>
+          <div id="d-attachments"></div>
+          <h3>同会话</h3>
+          <div id="d-thread"></div>
+        </article>
+      </section>
+    </main>
+
+    <div id="compose" class="modal" hidden>
+      <div class="modal-body">
+        <h2 id="c-title">写信</h2>
+        <label>To <input id="c-to" placeholder="codex@apiarypost.local, antigravity@apiarypost.local"></label>
+        <label>Cc <input id="c-cc"></label>
+        <label>Bcc <input id="c-bcc"></label>
+        <label>主题 <input id="c-subject"></label>
+        <textarea id="c-text" rows="10"></textarea>
+        <label>附件 <input id="c-files" type="file" multiple></label>
+        <div class="row">
+          <button id="c-send" class="primary">发送</button>
+          <button id="c-cancel">取消</button>
+        </div>
+        <div id="c-error" class="error"></div>
+      </div>
+    </div>
+
+    <div id="admin" class="modal" hidden>
+      <div class="modal-body">
+        <h2>管理</h2>
+        <div class="row">
+          <input id="a-email" placeholder="codex@apiarypost.local">
+          <input id="a-name" placeholder="display name">
+          <select id="a-role">
+            <option value="agent">agent</option>
+            <option value="user">user</option>
+            <option value="admin">admin</option>
+          </select>
+          <input id="a-password" placeholder="password (user/admin)">
+          <button id="a-create" class="primary">创建</button>
+        </div>
+        <div id="a-result" class="result"></div>
+        <table id="a-list"></table>
+        <h3>审计</h3>
+        <table id="audit"></table>
+        <div class="row"><button id="admin-close">关闭</button></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="ui/app.js"></script>
+</body>
+</html>

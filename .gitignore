@@ -1,0 +1,8 @@
+/apiarypost
+/apiarypost.exe
+/Makefile
+/.idea
+*.old
+*.db
+*.db-wal
+*.db-shm
